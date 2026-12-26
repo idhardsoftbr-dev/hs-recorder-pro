@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="imagens/faixa.webp" width="100%" alt="HS Recoder Pro. O jogo, o desktop, a webcam e cada som. Tudo gravado junto, tudo separado.">
+  <img src="imagens/faixa.webp" width="100%" alt="HS Recorder Pro. O jogo, o desktop, a webcam e cada som. Tudo gravado junto, tudo separado.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/idhardsoftbr-dev/hs-recoder-pro/releases/latest"><img src="imagens/baixar.png" width="260" alt="Baixar para Windows"></a>
+  <a href="https://github.com/idhardsoftbr-dev/hs-recorder-pro/releases/latest"><img src="imagens/baixar.png" width="260" alt="Baixar para Windows"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/idhardsoftbr-dev/hs-recoder-pro/releases/latest"><img src="https://img.shields.io/github/v/release/idhardsoftbr-dev/hs-recoder-pro?label=vers%C3%A3o&labelColor=0F0F0F&color=C85000" alt="Versão mais recente"></a>
+  <a href="https://github.com/idhardsoftbr-dev/hs-recorder-pro/releases/latest"><img src="https://img.shields.io/github/v/release/idhardsoftbr-dev/hs-recorder-pro?label=vers%C3%A3o&labelColor=0F0F0F&color=C85000" alt="Versão mais recente"></a>
   <img src="https://img.shields.io/badge/Windows-10%20e%2011%2C%2064%20bits-C85000?labelColor=0F0F0F" alt="Windows 10 e 11 de 64 bits">
   <img src="https://img.shields.io/badge/uso%20pessoal-gratuito-C85000?labelColor=0F0F0F" alt="Gratuito para uso pessoal">
   <img src="https://img.shields.io/badge/idiomas-portugu%C3%AAs%20e%20ingl%C3%AAs-C85000?labelColor=0F0F0F" alt="Em português e em inglês">
@@ -19,10 +19,10 @@
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
   <a href="#privacidade-e-internet">Privacidade</a> ·
   <a href="#perguntas-frequentes">Perguntas</a> ·
-  <a href="https://github.com/idhardsoftbr-dev/hs-recoder-pro/releases">Novidades</a>
+  <a href="https://github.com/idhardsoftbr-dev/hs-recorder-pro/releases">Novidades</a>
 </p>
 
-O HS Recoder Pro grava o jogo, o desktop, a webcam, o microfone e os sons do computador ao mesmo tempo, cada um no seu arquivo. Na hora de editar, tudo já está separado.
+O HS Recorder Pro grava o jogo, o desktop, a webcam, o microfone e os sons do computador ao mesmo tempo, cada um no seu arquivo. Na hora de editar, tudo já está separado.
 
 É em português, sem conta, sem anúncios e sem marca d'água no vídeo.
 
@@ -94,14 +94,15 @@ Enquanto você joga, só o vídeo do jogo grava. Quando você vai para o desktop
   </tr>
   <tr>
     <td><b>Automático.</b> Por jogo ou por horário.</td>
-    <td><b>Cortar.</b> Sem perder qualidade. O original não muda.</td>
+    <td><b>Cortar.</b> Sem perder qualidade, ou em um tamanho certo para enviar.</td>
   </tr>
 </table>
 
 ### Depois de gravar
 
 - **Gravações:** assista, corte, abra a pasta ou mande para a Lixeira.
-- **Marcadores:** marque um momento durante a gravação. Ele vira um capítulo no vídeo e uma linha em um arquivo de texto.
+- **Preparar para enviar:** faz uma cópia do trecho escolhido que cabe no e-mail, no Discord ou no WhatsApp. O original não muda.
+- **Marcadores:** marque um momento durante a gravação. Ele vira um capítulo no vídeo e uma linha em um arquivo de texto, e dois botões levam até ele na hora de cortar.
 - **Recuperação:** se o computador desligar no meio, o app tenta recuperar o arquivo na próxima vez que abrir.
 
 <details>
@@ -137,7 +138,7 @@ Enquanto você joga, só o vídeo do jogo grava. Quando você vai para o desktop
 
 ## Baixar e instalar
 
-1. Abra a [versão mais recente](https://github.com/idhardsoftbr-dev/hs-recoder-pro/releases/latest) e, em **Assets**, escolha um arquivo:
+1. Abra a [versão mais recente](https://github.com/idhardsoftbr-dev/hs-recorder-pro/releases/latest) e, em **Assets**, escolha um arquivo:
 
    | Arquivo | O que é |
    | --- | --- |
@@ -146,11 +147,13 @@ Enquanto você joga, só o vídeo do jogo grava. Quando você vai para o desktop
    | **atualizacao.json** | Lido pelo próprio app. Você não precisa baixar. |
 
 2. Abra o arquivo, leia os termos e siga o assistente.
-3. Clique em **Gravar** ou aperte **Ctrl + Shift + F10**. Os arquivos ficam em **Vídeos\HS Recoder Pro**.
+3. Clique em **Gravar** ou aperte **Ctrl + Shift + F10**. Os arquivos ficam em **Vídeos\HS Recorder Pro**.
 
 **Precisa de:** Windows 11, ou Windows 10 versão 2004 ou mais nova, de 64 bits. Não pede administrador.
 
 **Para atualizar:** uma vez por dia o app vê se saiu uma versão nova e avisa. Com um clique, ele baixa, confere a assinatura da HardSoft BR e abre o instalador.
+
+**Se você tem a versão 1.2.0 ou mais antiga:** a instalada se atualiza pelo próprio app, e o instalador leva as configurações para o nome novo. Quem usa a portátil precisa baixar esta à mão, uma vez.
 
 **Para desinstalar:** use a página Sobre ou os Aplicativos instalados do Windows. As gravações nunca são apagadas.
 
@@ -167,7 +170,7 @@ Se aparecer "O Windows protegeu o computador", o botão para continuar fica em *
 O GitHub mostra um código SHA-256 ao lado de cada arquivo da versão. Abra o PowerShell na pasta do download e compare:
 
 ```powershell
-Get-FileHash .\HS-Recoder-Pro-*
+Get-FileHash .\HS-Recorder-Pro-*
 ```
 
 Se os códigos forem iguais, o arquivo é o mesmo que foi publicado aqui.
@@ -231,11 +234,11 @@ Não. Filmes e séries com proteção de cópia não podem ser gravados. É uma 
 
 ## Problemas e sugestões
 
-Abra uma [issue](https://github.com/idhardsoftbr-dev/hs-recoder-pro/issues) com a versão do app, a do Windows e o que aconteceu. Antes de anexar uma imagem ou um vídeo, confira se não há dados pessoais.
+Abra uma [issue](https://github.com/idhardsoftbr-dev/hs-recorder-pro/issues) com a versão do app, a do Windows e o que aconteceu. Antes de anexar uma imagem ou um vídeo, confira se não há dados pessoais.
 
 ## Licença e componentes
 
-O HS Recoder Pro é gratuito para uso pessoal, em computadores seus ou com autorização. Os vídeos são seus, inclusive para publicar e ganhar dinheiro com eles. Não é permitido vender o app sem autorização, apresentar uma versão modificada como oficial nem apagar os avisos de autoria. O texto completo está nos [Termos de Uso](TERMOS-DE-USO.md).
+O HS Recorder Pro é gratuito para uso pessoal, em computadores seus ou com autorização. Os vídeos são seus, inclusive para publicar e ganhar dinheiro com eles. Não é permitido vender o app sem autorização, apresentar uma versão modificada como oficial nem apagar os avisos de autoria. O texto completo está nos [Termos de Uso](TERMOS-DE-USO.md).
 
 | Componente | Para que serve | Situação |
 | --- | --- | --- |
@@ -244,7 +247,7 @@ O HS Recoder Pro é gratuito para uso pessoal, em computadores seus ou com autor
 
 As licenças vão junto com o programa. Marcas e nomes de outras empresas pertencem aos seus donos, e o projeto não é ligado a elas.
 
-Conheça também o [HardSoft Optimizer](https://github.com/idhardsoftbr-dev/hardsoft-optimizer), que mostra, limpa e ajusta o computador.
+Conheça também o [HardSoft Optimizer](https://github.com/idhardsoftbr-dev/hardsoft-optimizer), que mostra, limpa e ajusta o computador. Com os dois abertos, só um ícone fica perto do relógio, com o menu dos dois.
 
 ---
 

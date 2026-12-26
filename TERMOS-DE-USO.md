@@ -1,8 +1,8 @@
-# Termos de Uso do HS Recoder Pro
+# Termos de Uso do HS Recorder Pro
 HardSoft BR • Versão 1.0 • 26 de dezembro de 2026
 
 ## Antes de começar
-O HS Recoder Pro grava a tela, os sons do computador, o microfone e a webcam. Uma gravação pode mostrar senhas, conversas, notificações, documentos e outras pessoas. Confira o que está aberto antes de gravar e assista ao vídeo antes de publicar. Grave outras pessoas só com a permissão delas.
+O HS Recorder Pro grava a tela, os sons do computador, o microfone e a webcam. Uma gravação pode mostrar senhas, conversas, notificações, documentos e outras pessoas. Confira o que está aberto antes de gravar e assista ao vídeo antes de publicar. Grave outras pessoas só com a permissão delas.
 
 ## 1. Aceite e licença
 Ao marcar “Li e aceito os Termos de Uso” e prosseguir, você aceita esta versão dos termos. Se discordar, cancele antes de instalar, atualizar ou iniciar a edição portátil.

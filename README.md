@@ -16,6 +16,8 @@
 <p align="center">
   <a href="#alternar">Alternar</a> ·
   <a href="#o-que-ele-faz">O que ele faz</a> ·
+  <a href="#editar">Editar</a> ·
+  <a href="#acessibilidade">Acessibilidade</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
   <a href="#privacidade-e-internet">Privacidade</a> ·
   <a href="#perguntas-frequentes">Perguntas</a> ·
@@ -31,7 +33,7 @@ O HS Recorder Pro grava o jogo, o desktop, a webcam, o microfone e os sons do co
 Enquanto você joga, só o vídeo do jogo grava. Quando você vai para o desktop, o jogo pausa e o desktop assume. Ao voltar, é o contrário. No fim, há um vídeo só do jogo e outro só do desktop, sem nada para cortar.
 
 <p align="center">
-  <img src="imagens/alternar.webp" width="100%" alt="Página Gravar durante uma gravação: o vídeo do jogo fica em pausa quando o desktop aparece e volta a gravar quando o jogo volta.">
+  <img src="imagens/alternar.webp" width="100%" alt="Página Gravar durante uma gravação, com o cartão laranja do tempo e as prévias ao lado: o vídeo do jogo fica em pausa quando o desktop aparece e volta a gravar quando o jogo volta.">
 </p>
 
 <p align="center"><sub>As imagens desta página usam um computador e jogos inventados.</sub></p>
@@ -53,17 +55,34 @@ Enquanto você joga, só o vídeo do jogo grava. Quando você vai para o desktop
 
 - **De 30 a 120 fps**, em H.264, HEVC ou AV1, nos formatos MP4, MKV e MOV. As opções disponíveis dependem da placa de vídeo.
 - **Vertical, retrato ou quadrado:** grava pronto para Reels, Shorts e TikTok.
-- **Webcam em um vídeo só dela**, no mesmo tempo dos outros. Você decide na edição onde ela aparece.
 - **Cliques em destaque** no vídeo do desktop, para tutoriais.
+
+### Webcam
+
+- **Dentro do vídeo:** fixa em um dos quatro cantos, ou em uma caixa que você arrasta e redimensiona enquanto grava. A caixa não aparece no vídeo, e você escolhe em quais vídeos a webcam entra.
+- **Em um arquivo só dela:** no mesmo tempo dos outros, para posicionar na edição.
+- **Ajustes de imagem:** brilho, contraste, cor, nitidez, zoom e formato, vendo o resultado antes de gravar.
+
+### Teleprompter
+
+O texto passa em uma janela que você move, perto da câmera. Você escolhe a velocidade e o tamanho da letra. A janela não aparece nos vídeos nem nas fotos.
 
 <table>
   <tr>
-    <td width="50%"><img src="imagens/video.webp" alt="Página Vídeo, com quadros por segundo, resolução, enquadramento, qualidade, codificação e formato."></td>
-    <td width="50%"><img src="imagens/webcam.webp" alt="Página Gravar com três vídeos: o jogo e a webcam gravando e o desktop em pausa."></td>
+    <td width="50%"><img src="imagens/webcam.webp" alt="Página Webcam, com a prévia da câmera e os ajustes de brilho, contraste, cor e nitidez."></td>
+    <td width="50%"><img src="imagens/teleprompter.webp" alt="Página Teleprompter, com o texto, o lugar da janela, o tamanho da letra e a velocidade."></td>
   </tr>
   <tr>
+    <td><b>Webcam.</b> O ajuste aparece na hora, antes de gravar.</td>
+    <td><b>Teleprompter.</b> Só você vê o texto.</td>
+  </tr>
+  <tr>
+    <td><img src="imagens/gravando.webp" alt="Página Gravar com três vídeos: o jogo e a webcam gravando e o desktop em pausa."></td>
+    <td><img src="imagens/video.webp" alt="Página Vídeo, com quadros por segundo, resolução, enquadramento, qualidade, codificação e formato."></td>
+  </tr>
+  <tr>
+    <td><b>Webcam separada.</b> Um terceiro vídeo, ao lado do jogo e do desktop.</td>
     <td><b>Vídeo.</b> O resumo mostra quanto espaço uma hora ocupa.</td>
-    <td><b>Webcam.</b> Um terceiro vídeo, separado do jogo e do desktop.</td>
   </tr>
 </table>
 
@@ -71,6 +90,8 @@ Enquanto você joga, só o vídeo do jogo grava. Quando você vai para o desktop
 
 - **Quatro sons separados:** jogo, microfone, conversa (Discord, TeamSpeak ou WhatsApp) e o resto do computador.
 - **Em faixas do vídeo e em arquivos** WAV, FLAC ou M4A. Dá para escolher só um dos dois.
+- **Ganho, graves, médios, presença e agudos** para cada som. Para a voz, há ajustes prontos, porta de ruído, volume igual e corte do ronco.
+- **Falar e ouvir:** grave alguns segundos da sua voz e escute antes de começar.
 - **Limpar o ruído:** abaixa a ventoinha, o chiado e o zumbido do microfone.
 - **Aviso de microfone mudo:** se ele não captar nada, o app avisa durante a gravação.
 
@@ -88,22 +109,51 @@ Enquanto você joga, só o vídeo do jogo grava. Quando você vai para o desktop
     <td><b>Áudio.</b> O volume de cada som muda até durante a gravação.</td>
     <td><b>Replay.</b> O disco só é usado quando você salva.</td>
   </tr>
+</table>
+
+## Editar
+
+Em **Gravações**, o botão **Editar** tem quatro abas. O original nunca muda: cada edição cria um arquivo novo.
+
+- **Trecho:** corta sem perder qualidade. **Preparar para enviar** faz uma cópia que cabe no e-mail, no Discord ou no WhatsApp.
+- **Áudio:** muda o volume e o som de cada faixa depois da gravação, ouvindo o resultado. A imagem não perde qualidade.
+- **Melhores momentos:** junta em um vídeo só os trechos em volta das suas marcações.
+- **Vertical:** monta um vídeo para Reels, Shorts e TikTok, com a webcam em cima ou embaixo do jogo.
+
+<table>
   <tr>
-    <td><img src="imagens/automatico.webp" alt="Página Automático, com três horários marcados."></td>
-    <td><img src="imagens/cortar.webp" alt="Página Cortar, com a prévia do vídeo e o trecho escolhido."></td>
+    <td width="50%"><img src="imagens/editar-trecho.webp" alt="Aba Trecho, com a prévia do vídeo e o pedaço escolhido na linha do tempo."></td>
+    <td width="50%"><img src="imagens/editar-audio.webp" alt="Aba Áudio, com a prévia do vídeo e a linha do tempo."></td>
   </tr>
   <tr>
-    <td><b>Automático.</b> Por jogo ou por horário.</td>
-    <td><b>Cortar.</b> Sem perder qualidade, ou em um tamanho certo para enviar.</td>
+    <td><b>Trecho.</b> Escolha o começo e o fim.</td>
+    <td><b>Áudio.</b> Cada faixa com o seu ajuste.</td>
+  </tr>
+  <tr>
+    <td><img src="imagens/editar-momentos.webp" alt="Aba Melhores momentos, com quatro trechos marcados na linha do tempo."></td>
+    <td><img src="imagens/editar-vertical.webp" alt="Aba Vertical, com a webcam em cima e o jogo embaixo em um vídeo 9:16."></td>
+  </tr>
+  <tr>
+    <td><b>Melhores momentos.</b> Um vídeo só com o que você marcou.</td>
+    <td><b>Vertical.</b> A webcam e o jogo em 9:16.</td>
   </tr>
 </table>
 
-### Depois de gravar
+**Marcadores:** marque um momento durante a gravação. Ele vira um capítulo no vídeo, uma linha em um arquivo de texto e um ponto na linha do tempo de Editar.
 
-- **Gravações:** assista, corte, abra a pasta ou mande para a Lixeira.
-- **Preparar para enviar:** faz uma cópia do trecho escolhido que cabe no e-mail, no Discord ou no WhatsApp. O original não muda.
-- **Marcadores:** marque um momento durante a gravação. Ele vira um capítulo no vídeo e uma linha em um arquivo de texto, e dois botões levam até ele na hora de cortar.
-- **Recuperação:** se o computador desligar no meio, o app tenta recuperar o arquivo na próxima vez que abrir.
+**Recuperação:** se o computador desligar no meio, o app tenta recuperar o arquivo na próxima vez que abrir.
+
+## Acessibilidade
+
+Letras e botões de 100% a 200%, alto contraste, negrito, mais espaço entre as letras, cores para daltonismo, contorno forte do teclado e menos movimento. São sete conjuntos prontos, ou um ajuste de cada vez.
+
+O Narrador e outros leitores de tela leem os botões e os textos das páginas. No teclado, as setas andam entre os botões, **F6** troca entre o menu e a página, e **F1** abre Acessibilidade.
+
+<p align="center">
+  <img src="imagens/acessibilidade.webp" width="75%" alt="Página Acessibilidade, com sete conjuntos prontos e os ajustes de tamanho, contraste e peso das letras.">
+</p>
+
+A busca (**Ctrl + K**) acha qualquer página ou ajuste pelo nome. Quem prefere o visual anterior escolhe **Padrão** em **Configurações > Visual**, com as mesmas funções.
 
 <details>
 <summary><b>Mais telas</b></summary>
@@ -111,29 +161,33 @@ Enquanto você joga, só o vídeo do jogo grava. Quando você vai para o desktop
 <table>
   <tr>
     <td width="50%"><img src="imagens/gravar.webp" alt="Página Gravar antes de começar."></td>
-    <td width="50%"><img src="imagens/tema-claro.webp" alt="Página Gravar no tema claro, com o menu aberto."></td>
+    <td width="50%"><img src="imagens/tema-claro.webp" alt="Página Gravar no tema claro, durante uma gravação."></td>
   </tr>
   <tr>
     <td>Pronto para gravar.</td>
-    <td>Tema claro, com o menu aberto.</td>
+    <td>Tema claro.</td>
   </tr>
   <tr>
     <td><img src="imagens/gravacoes.webp" alt="Página Gravações, com os arquivos de cada gravação."></td>
-    <td><img src="imagens/atalhos.webp" alt="Página Atalhos, com seis atalhos do teclado."></td>
+    <td><img src="imagens/automatico.webp" alt="Página Automático, com três horários marcados."></td>
   </tr>
   <tr>
     <td>Gravações.</td>
-    <td>Atalhos, que funcionam dentro do jogo.</td>
+    <td>Automático, por jogo ou por horário.</td>
   </tr>
   <tr>
+    <td><img src="imagens/atalhos.webp" alt="Página Atalhos, com os atalhos do teclado."></td>
     <td><img src="imagens/configuracoes.webp" alt="Página Configurações."></td>
-    <td><img src="imagens/atualizacao.webp" alt="Página Sobre, com o aviso de uma versão nova."></td>
   </tr>
   <tr>
+    <td>Atalhos, que funcionam dentro do jogo.</td>
     <td>Configurações.</td>
-    <td>Aviso de versão nova, em Sobre.</td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="imagens/busca.webp" width="50%" alt="Página Buscar, com sugestões de páginas.">
+</p>
 </details>
 
 ## Baixar e instalar
@@ -183,9 +237,10 @@ O app não tem conta, anúncios nem telemetria. Vídeos, sons, fotos e configura
 
 A única consulta automática é a de versão nova, uma vez por dia, aqui no GitHub. Ela não leva dados seus nem do computador e pode ser desligada em **Configurações**. Como em qualquer site, o servidor vê o endereço IP da conexão.
 
-- **Microfone:** só abre ao gravar, com o replay ligado ou no teste de microfone.
-- **Webcam:** começa desligada. Só abre ao gravar com ela ligada ou no teste. O replay nunca a usa.
-- **Teclado:** não é lido. O Windows avisa o app só quando um dos seus atalhos é usado.
+- **Microfone:** só abre ao gravar, com o replay ligado, no teste de microfone ou em Falar e ouvir, que guarda os segundos só na memória.
+- **Webcam:** começa desligada. Só abre ao gravar com ela ligada ou no teste da página Webcam. O replay sozinho nunca a liga.
+- **Teleprompter:** o texto fica só no seu computador.
+- **Teclado:** não é lido fora do app. O Windows avisa o app só quando um dos seus atalhos é usado.
 - **Jogos:** nada é colocado dentro deles. A imagem vem da captura oficial do Windows.
 
 Uma gravação pode mostrar senhas, conversas e outras pessoas. Confira o vídeo antes de publicar e grave outras pessoas só com a permissão delas. Os detalhes estão nos [Termos de Uso](TERMOS-DE-USO.md).
